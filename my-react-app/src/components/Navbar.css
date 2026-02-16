@@ -1,0 +1,161 @@
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #000000;
+  color: white;
+  padding: 10px 20px;
+  height: 70px;
+  font-family: sans-serif;
+}
+
+.navLeft {
+  display: flex;
+  align-items: center;
+}
+
+.navLogo {
+  width: 65px;
+  height: 65px;
+  cursor: pointer;
+}
+
+.navCenter {
+  display: flex;
+  align-items: center;
+  flex: 1;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 7px;
+}
+
+.homeCircle {
+  width: 50px;
+  height: 50px;
+  background-color: #242424;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.homeCircle:hover {
+  transform: scale(1.1);
+}
+
+.navIcon1 {
+  font-size: 30px;
+}
+
+.searchBar {
+  display: flex;
+  align-items: center;
+  background-color: #242424;
+  border-radius: 30px;
+  padding: 15px 15px;
+  width: 60%;
+  max-width: 500px;
+}
+
+.searchIcon {
+  font-size: 23px;
+  margin-right: 10px;
+  color: #b3b3b3;
+}
+
+.searchBar input {
+  flex: 1;
+  background: transparent;
+  border: none;
+  outline: none;
+  color: white;
+  font-size: 16px;
+}
+
+.divider {
+  width: 1px;
+  height: 60%;
+  background-color: rgba(255, 255, 255, 0.3);
+  margin: 0 10px;
+  align-self: center;
+}
+
+.browseIcon {
+  font-size: 24px;
+  margin-left: 10px;
+  color: #b3b3b3;
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+.browseIcon:hover {
+  color: #fff;
+}
+
+.navRight {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.installApp {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+.installIcon {
+  font-size: 14px;
+  color: #b3b3b3;
+  transition: color 0.2s ease, transform 0.2s ease;
+}
+
+.installApp:hover .installIcon {
+  color: #fff;
+  transform: scale(1.1);
+}
+
+.installLink {
+  color: #b3b3b3;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 500;
+  transition: color 0.2s ease;
+}
+
+.installApp:hover .installLink {
+  color: #fff;
+}
+
+.navIcon {
+  font-size: 20px;
+  cursor: pointer;
+  color: #b3b3b3;
+  transition: color 0.2s ease;
+}
+
+.navIcon:hover {
+  color: white;
+}
+
+.userInitial {
+  background-color: brown;
+  border-radius: 50%;
+  width: 35px;
+  height: 35px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: bold;
+  color: white;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.userInitial:hover {
+  transform: scale(1.1);
+}

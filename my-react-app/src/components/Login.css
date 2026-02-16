@@ -1,0 +1,149 @@
+.login {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-color: rgb(0, 0, 0);
+  color: white;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.loginContainer {
+  margin-top: 200px;
+   padding: 40px;
+   border-radius: 12px;
+   width: 450px;
+   text-align: center;
+}
+
+.loginLogo {
+  width: 130px;
+}
+
+h2 {
+  font-size: 40px;
+  font-weight: bold;
+  margin-bottom: 30px;
+}
+
+.loginInput {
+  width: 100%;
+  padding: 14px;
+  border: 1px solid white;
+  border-radius: 5px;
+  margin-bottom: 15px;
+  background-color: #1c1c1c;
+  color: white;
+  font-size: 14px;
+  outline: none;
+  background-color: transparent;
+}
+
+.loginmainBtn {
+  background-color: #1db954;
+  color: black;
+  border: none;
+  padding: 14px;
+  border-radius: 30px;
+  width: 100%;
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-bottom: 20px;
+  transition: background-color 0.3s, transform 0.2s;
+}
+
+.loginmainBtn:hover {
+  background-color: #1ed760;
+  transform: scale(1.03);
+}
+
+.Divider {
+    margin-bottom: 20px;
+    position: relative;
+}
+
+.Divider::before,
+.Divider::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  width: 40%;
+  height: 1px;
+  background-color: #333;
+}
+
+.Divider::before {
+  left: 0;
+}
+
+.Divider::after {
+  right: 0;
+}
+
+.altLogin {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 60px;
+}
+
+.altBtn {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  background-color: transparent;
+  border: 1px solid #b3b3b3;
+  color: white;
+  padding: 14px;
+  border-radius: 30px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background-color 0.2s; 
+  transform: 0.2s;
+}
+
+.altBtn:hover {
+  background-color: #2a2a2a;
+  transform: scale(1.05);
+}
+
+.icon {
+  position: absolute;
+  left: 16px;
+  font-size: 18px;
+}
+
+.google .icon { color: #db4437; }
+.facebook .icon { color: rgb(63, 103, 178); }
+.apple .icon { color: rgb(255, 255, 255); }
+.phone .icon { color: white; }
+
+.forgot {
+  display: block;
+  color: #b3b3b3;
+  font-size: 14px;
+  text-decoration: none;
+  margin-bottom: 15px;
+}
+
+.forgot:hover {
+  text-decoration: underline;
+}
+
+.signup {
+  font-size: 14px;
+  color: #b3b3b3;
+}
+
+.signup a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.signup a:hover {
+  text-decoration: underline;
+}
